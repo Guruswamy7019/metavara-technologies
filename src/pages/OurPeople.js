@@ -76,30 +76,30 @@ const OurPeople = () => {
     {
 
       id: 105,
-      name: 'Prajwal M',
-      role: 'Python Developer',
-      image: '/images/team/prajwal-m.png',
-      linkedin: 'https://linkedin.com/',
-      accent: '#1976d2',
-      description: 'Experienced Python developer focused on enterprise automation.'
-    },
+      name: 'Prajwal M',  
+      role: 'Python Developer', 
+     image: '/images/team/prajwal-m.png',     
+    linkedin: 'https://linkedin.com/',  
+     accent: '#1976d2',
+   description: 'Experienced Python developer focused on enterprise automation.' 
+  },
 
     {
       id: 201,
-      name: 'Anil Kumar Reddy N',
-      role: 'ReactJs Developer',
-      image: '/images/team/anil-kumar-reddy.jpeg',
-      linkedin: 'https://linkedin.com/',
-      accent: '#006064', description: 'Experienced ReactJs developer focused on enterprise automation.'
-    },
-    {
-      id: 202,
-      name: 'Neerajakshulu Ambati',
-      role: 'ReactJs Developer',
-      image: '/images/team/neerajakshulu-ambati.jpeg',
-      linkedin: 'https://linkedin.com/in/neerajakshulu-ambati-aa5773126?',
-      accent: '#00838f',
-      description: 'Experienced ReactJs developer. Passionate about learning new things in a dynamic environment.'
+     name: 'Anil Kumar Reddy N', 
+    role: 'ReactJs Developer', 
+    image: '/images/team/anil-kumar-reddy.jpeg',
+    linkedin: 'https://linkedin.com/', 
+   accent: '#006064', description: 'Experienced ReactJs developer focused on enterprise automation.' 
+  },
+    { 
+     id: 202, 
+    name: 'Neerajakshulu Ambati', 
+    role: 'ReactJs Developer',  
+    image: '/images/team/neerajakshulu-ambati.jpeg',  
+    linkedin: 'https://linkedin.com/in/neerajakshulu-ambati-aa5773126?',  
+   accent: '#00838f', 
+  description: 'Experienced ReactJs developer. Passionate about learning new things in a dynamic environment.' 
     },
 
     {
@@ -114,15 +114,15 @@ const OurPeople = () => {
     },
     {
       id: 204,
-      name: 'Pallavi Biradar',
-      role: 'ReactJs Developer',
-      image: '/images/team/pallavi-biradar.png',
-      linkedin: 'https://linkedin.com/',
-      accent: '#004d61',
-      description: 'Experienced ReactJs developer focused on enterprise automation.'
-
-    },
-    {
+     name: 'Pallavi Biradar', 
+    role: 'ReactJs Developer',   
+  image: '/images/team/pallavi-biradar.png',  
+  linkedin: 'https://linkedin.com/',                                           
+  accent: '#004d61',
+  description: 'Experienced ReactJs developer focused on enterprise automation.' 
+                
+  },
+    { 
       id: 206,
       name: 'Guruswamy',
       role: 'ReactJs Developer',
@@ -166,33 +166,33 @@ const OurPeople = () => {
     },
 
     {
-      id: 302,
-      name: 'Mahammad Shareef',
-      role: 'Fullstack Developer',
-      image: '/images/team/shaik-mahammad-shareef.png',
-      linkedin: 'https://linkedin.com/',
-      accent: '#6c63ff',
-      description: 'Experienced Fullstack Developer focused on enterprise automation.'
-    },
-    {
-      id: 303,
-      name: 'Hemanth K',
-      role: 'DevOps Engineer',
-      image: '/images/team/hemanth-k.png',
-      linkedin: 'https://linkedin.com/',
+     id: 302,
+    name: 'Mahammad Shareef', 
+  role: 'Fullstack Developer', 
+  image: '/images/team/shaik-mahammad-shareef.png', 
+  linkedin: 'https://linkedin.com/',   
+  accent: '#6c63ff',
+ description: 'Experienced Fullstack Developer focused on enterprise automation.' 
+  },
+    { 
+      id: 303, 
+      name: 'Hemanth K', 
+      role: 'DevOps Engineer',   
+      image: '/images/team/hemanth-k.png', 
+       linkedin: 'https://linkedin.com/',  
       accent: '#2496ED',
       description: 'Experienced DevOps Engineer focused on enterprise automation.'
     },
     {
-      id: 304,
-      name: 'Akshatha G K',
-      role: 'DevOps Engineer',
-      image: '/images/team/akshatha-g-k.png',
-      linkedin: 'https://linkedin.com/',
-      accent: '#2496ED',
-      description: 'Experienced DevOps Engineer focused on enterprise automation.'
-    },
-    {
+       id: 304,
+      name: 'Akshatha G K',  
+    role: 'DevOps Engineer',   
+    image: '/images/team/akshatha-g-k.png',   
+    linkedin: 'https://linkedin.com/',                                            
+   accent: '#2496ED',
+   description: 'Experienced DevOps Engineer focused on enterprise automation.' 
+  },
+    { 
       id: 305,
       name: 'Krishnaveni Linga',
       role: 'DevOps Engineer',
@@ -214,12 +214,12 @@ const OurPeople = () => {
 
     {
       id: 307,
-      name: 'Manoj Bacha',
-      role: 'DevOps Engineer',
-      image: '/images/team/manoj-bacha.png',
-      linkedin: 'https://linkedin.com/',
-      accent: '#2496ED',
-      description: 'Experienced DevOps Engineer focused on enterprise automation.'
+    name: 'Manoj Bacha', 
+  role: 'DevOps Engineer',   
+  image: '/images/team/manoj-bacha.png',             
+  linkedin: 'https://linkedin.com/',                
+   accent: '#2496ED',
+  description: 'Experienced DevOps Engineer focused on enterprise automation.' 
     },
 
     {
@@ -252,16 +252,16 @@ const OurPeople = () => {
       description: 'Experienced HR focused on Functional Testing, Regression Testing, Smoke and Sanity Testing.'
     },
     {
-      id: 311,
-      name: 'Rajani G',
-      role: 'Quality Analyst',
-      image: '/images/team/rajani-g.png',
-      linkedin: 'https://linkedin.com/',
-      accent: '#22c55e',
-      description: 'Experienced Quality Analyst focused on enterprise automation.'
-
-    },
-
+       id: 311,
+       name: 'Rajani G',  
+      role: 'Quality Analyst', 
+      image: '/images/team/rajani-g.png',  
+      linkedin: 'https://linkedin.com/',                                           
+     accent: '#22c55e', 
+     description: 'Experienced Quality Analyst focused on enterprise automation.' 
+  
+  },
+  
   ];
 
   const AnimatedCard = ({ person, index, onClick }) => {
