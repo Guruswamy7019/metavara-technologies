@@ -79,7 +79,7 @@ const OurPeople = () => {
       name: 'Prajwal M',  
       role: 'Python Developer', 
      image: '/images/team/prajwal-m.png',     
-    linkedin: 'https://linkedin.com/',  
+    linkedin: 'https://www.linkedin.com/in/prajwal-m-gowda-933979265',  
      accent: '#1976d2',
    description: 'Experienced Python developer focused on enterprise automation.' 
   },
@@ -89,7 +89,7 @@ const OurPeople = () => {
      name: 'Anil Kumar Reddy N', 
     role: 'ReactJs Developer', 
     image: '/images/team/anil-kumar-reddy.jpeg',
-    linkedin: 'https://linkedin.com/', 
+    linkedin: 'https://www.linkedin.com/in/anil-kumar-reddy-nare', 
    accent: '#006064', description: 'Experienced ReactJs developer focused on enterprise automation.' 
   },
     { 
@@ -117,7 +117,7 @@ const OurPeople = () => {
      name: 'Pallavi Biradar', 
     role: 'ReactJs Developer',   
   image: '/images/team/pallavi-biradar.png',  
-  linkedin: 'https://linkedin.com/',                                           
+  linkedin: 'https://www.linkedin.com/in/pallavi-biradar-98579627a',                                           
   accent: '#004d61',
   description: 'Experienced ReactJs developer focused on enterprise automation.' 
                 
@@ -188,7 +188,7 @@ const OurPeople = () => {
       name: 'Akshatha G K',  
     role: 'DevOps Engineer',   
     image: '/images/team/akshatha-g-k.png',   
-    linkedin: 'https://linkedin.com/',                                            
+    linkedin: 'https://linkedin.com/in/akshatha-g-k-63266524b',                                            
    accent: '#2496ED',
    description: 'Experienced DevOps Engineer focused on enterprise automation.' 
   },
@@ -217,7 +217,7 @@ const OurPeople = () => {
     name: 'Manoj Bacha', 
   role: 'DevOps Engineer',   
   image: '/images/team/manoj-bacha.png',             
-  linkedin: 'https://linkedin.com/',                
+  linkedin: 'https://linkedin.com/in/reddyvari-manoj-4972b73a3',                
    accent: '#2496ED',
   description: 'Experienced DevOps Engineer focused on enterprise automation.' 
     },
@@ -256,7 +256,7 @@ const OurPeople = () => {
        name: 'Rajani G',  
       role: 'Quality Analyst', 
       image: '/images/team/rajani-g.png',  
-      linkedin: 'https://linkedin.com/',                                           
+      linkedin: 'https://linkedin.com/in/rajani-reddy-4d4m20',                                           
      accent: '#22c55e', 
      description: 'Experienced Quality Analyst focused on enterprise automation.' 
   
